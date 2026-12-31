@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_ashampoo-snap-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ashampoo-snap-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Ashampoo Snap 2026 is the 26-series build of Ashampoo's screen capture and recording tool, version 26.0.6, published on 1 October 2026. The installer (ashampoo_snap_pro_26_26.0.6.exe) is a 47.2 MB 64-bit setup for Windows 10 and Windows 11. One launch puts a capture bar on screen: take a full-screen shot, an active window or a drag-selected rectangle, start a screen video, or grab a scrolling page that is taller than the display.
@@ -24,7 +24,7 @@ Video capture records the desktop, a webcam or both at once, and picture-in-pict
 ![Ashampoo Snap 2026 live edit overlay with text annotation and the capture toolbar](screenshots/ashampoo-snap-2026-live-edit.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_ashampoo-snap-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ashampoo-snap-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## What's inside
@@ -107,7 +107,7 @@ Windows 10 and Windows 11 are the main targets; the build is 64-bit only. Window
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_ashampoo-snap-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ashampoo-snap-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## License
